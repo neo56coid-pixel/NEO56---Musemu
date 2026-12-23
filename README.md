@@ -6,17 +6,20 @@ Aplikasi Android untuk mengelola banyak akun Muse (muse.ai) dalam satu aplikasi 
 
 ## Fitur
 - 50 slot akun, tiap akun proses & sesi login sendiri
-- Tambah / ubah nama / hapus akun, pindah akun cepat
-- 4 tema: Terang, Redup, Gelap, Biru Kalem (Pengaturan > Tema)
+- Tambah / ubah nama / hapus akun, grup + pin Favorit, pindah akun cepat
+- **Proxy per akun (v1.3)**: Tanpa Proxy / HTTP / SOCKS5 + username/password, Uji Proxy menampilkan IP keluar
+- **Monitor sisa token (v1.6)**: bar + persen di kartu akun, peringatan bila hampir habis
+- Cadangan & pulihkan, impor proxy massal, kunci aplikasi PIN/sidik jari, cek update
+- **Tab Network (v1.7)**: papan pantau + pengatur tim koordinator-anggota untuk Muse Network resmi — status koneksi per anggota, panduan Undang Anggota, catatan tugas/progres, teks perintah siap tempel
+- 4 tema: Terang, Redup, Gelap, Biru Kalem
 - Upload file, unduhan ke folder Downloads, kamera & mikrofon untuk voice
 - Jaga slot tetap hidup di latar belakang
-- **Broadcast berfungsi (v1.2)**: satu pesan ke banyak akun terpilih, berurutan satu per satu, ada progres, tombol Berhenti, dan riwayat
-- Server broadcast opsional (Pengaturan > URL + token); dikosongkan = mode lokal penuh
-- Secara bawaan tanpa server, tanpa pelacak — semua tersimpan hanya di HP
+- Tanpa Broadcast, tanpa server, tanpa pelacak — semua tersimpan hanya di HP
 
 ## Unduh
-APK terbaru ada di halaman **Releases**. Syarat: Android 9 ke atas.
+APK terbaru (v1.7): https://github.com/neo56coid-pixel/NEO56---Musemu/releases/download/v1.7/NEO56-Musedub.apk
+Versi lain ada di halaman **Releases**. Syarat: Android 9 ke atas.
 Pasang: unduh APK → buka dari Files → izinkan "install dari sumber tidak dikenal" bila diminta → Install → + Tambah Akun → Simpan & Login.
 
 ## Catatan
-Aplikasi pihak ketiga, bukan aplikasi resmi Meta/Muse. Monitor token masih pratinjau tahap 2.
+Aplikasi pihak ketiga, bukan aplikasi resmi Meta/Muse. Muse Network adalah fitur resmi Meta; percakapan antar Muse terjadi di Muse resmi, aplikasi ini hanya papan pantau + pengatur tim.
