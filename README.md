@@ -1,6 +1,6 @@
 # NEO56-Musedub
 
-Aplikasi Android untuk mengelola banyak akun Muse (muse.ai) dalam satu aplikasi — 50 slot login terpisah, tidak saling timpa.
+Aplikasi Android & Windows untuk mengelola banyak akun Muse (muse.ai) dalam satu aplikasi — 50 slot login terpisah, tidak saling timpa.
 
 ![Jumlah download](https://img.shields.io/github/downloads/neo56coid-pixel/NEO56---Musemu/total)
 
@@ -20,6 +20,16 @@ Aplikasi Android untuk mengelola banyak akun Muse (muse.ai) dalam satu aplikasi 
 APK terbaru (v1.7): https://github.com/neo56coid-pixel/NEO56---Musemu/releases/download/v1.7/NEO56-Musedub.apk
 Versi lain ada di halaman **Releases**. Syarat: Android 9 ke atas.
 Pasang: unduh APK → buka dari Files → izinkan "install dari sumber tidak dikenal" bila diminta → Install → + Tambah Akun → Simpan & Login.
+
+## Windows (1.1.0)
+- 50 slot akun Muse, sesi login terpisah per slot, sidebar akun bisa ditutup agar layar Muse lebih lebar
+- **Proxy per akun** HTTP/SOCKS5 + Uji Proxy
+- **Upload config VPN WireGuard `.conf`**: tiap akun bisa punya config VPN sendiri-sendiri dan aktif bersamaan, atau satu config dipasang ke akun terpilih / semua akun (berbagi satu koneksi, IP keluar sama). VPN hanya untuk akun yang dipilih, tidak mengubah koneksi seluruh PC, tidak perlu Administrator. Tes Koneksi menampilkan IP keluar, negara/kota, dan latensi. Config tersimpan terenkripsi (DPAPI) hanya di PC pengguna.
+- **Update dari dalam aplikasi**: cek versi Windows terbaru di GitHub saat dibuka + tombol **Cek Update** di Pengaturan; installer versi baru diunduh dari dalam aplikasi dan diverifikasi ukuran + SHA-256 sebelum dibuka.
+- 4 tema: Terang, Redup, Gelap, Biru Kalem. Tanpa Broadcast.
+
+Unduh installer Windows 1.1.0: https://github.com/neo56coid-pixel/NEO56---Musemu/releases/download/windows-v1.1.0/NEO56-Musedub-Windows-1.1.0-Setup.exe
+Syarat: Windows 10/11 64-bit. Installer belum ditandatangani digital; bila SmartScreen muncul: More info > Run anyway. Config VPN disediakan pengguna dari penyedia VPN yang memberi file WireGuard `.conf`.
 
 ## Catatan
 Aplikasi pihak ketiga, bukan aplikasi resmi Meta/Muse. Muse Network adalah fitur resmi Meta; percakapan antar Muse terjadi di Muse resmi, aplikasi ini hanya papan pantau + pengatur tim.
