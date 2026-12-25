@@ -9,16 +9,18 @@ Aplikasi Android & Windows untuk mengelola banyak akun Muse (muse.ai) dalam satu
 - Tambah / ubah nama / hapus akun, grup + pin Favorit, pindah akun cepat
 - **Proxy per akun (v1.3)**: Tanpa Proxy / HTTP / SOCKS5 + username/password, Uji Proxy menampilkan IP keluar
 - **Monitor sisa token (v1.6)**: bar + persen di kartu akun, peringatan bila hampir habis
-- Cadangan & pulihkan, impor proxy massal, kunci aplikasi PIN/sidik jari, cek update
+- Cadangan & pulihkan, impor proxy massal, kunci aplikasi PIN/sidik jari
 - **Tab Network (v1.7)**: papan pantau + pengatur tim koordinator-anggota untuk Muse Network resmi — status koneksi per anggota, panduan Undang Anggota, catatan tugas/progres, teks perintah siap tempel
+- **Upload config VPN WireGuard `.conf` (v1.8)**: tiap akun bisa punya config VPN sendiri-sendiri dan aktif bersamaan, atau satu config dipasang ke akun terpilih / semua akun (berbagi satu koneksi, IP keluar sama). VPN hanya untuk akun yang dipilih — tidak mengubah koneksi seluruh HP, bukan VPN sistem Android. Tes Koneksi menampilkan IP keluar, negara/kota, dan latensi; tunnel gagal tidak bocor ke IP asli (fail-closed). Config tersimpan terenkripsi (Android Keystore) hanya di HP pengguna, private key tidak ditampilkan. Config disediakan pengguna dari penyedia VPN-nya. Cadangan yang diekspor ikut membawa config VPN dan berisi private key — simpan aman, jangan dibagikan.
+- **Update dari dalam aplikasi (v1.8)**: cek otomatis saat dibuka + tombol **Cek Update** di Atur; APK versi Android baru diunduh dari GitHub, diverifikasi ukuran + SHA-256, lalu installer Android dibuka untuk konfirmasi
 - 4 tema: Terang, Redup, Gelap, Biru Kalem
 - Upload file, unduhan ke folder Downloads, kamera & mikrofon untuk voice
 - Jaga slot tetap hidup di latar belakang
 - Tanpa Broadcast, tanpa server, tanpa pelacak — semua tersimpan hanya di HP
 
 ## Unduh
-APK terbaru (v1.7): https://github.com/neo56coid-pixel/NEO56---Musemu/releases/download/v1.7/NEO56-Musedub.apk
-Versi lain ada di halaman **Releases**. Syarat: Android 9 ke atas.
+APK terbaru (v1.8): https://github.com/neo56coid-pixel/NEO56---Musemu/releases/download/v1.8/NEO56-Musedub.apk
+Versi lain ada di halaman **Releases**. Syarat: Android 9 ke atas. Ukuran APK sekitar 13 MB karena mesin tunnel VPN ikut dibundel.
 Pasang: unduh APK → buka dari Files → izinkan "install dari sumber tidak dikenal" bila diminta → Install → + Tambah Akun → Simpan & Login.
 
 ## Windows (1.1.0)
