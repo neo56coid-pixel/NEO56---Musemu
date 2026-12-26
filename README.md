@@ -23,14 +23,15 @@ APK terbaru (v1.8): https://github.com/neo56coid-pixel/NEO56---Musemu/releases/d
 Versi lain ada di halaman **Releases**. Syarat: Android 9 ke atas. Ukuran APK sekitar 13 MB karena mesin tunnel VPN ikut dibundel.
 Pasang: unduh APK → buka dari Files → izinkan "install dari sumber tidak dikenal" bila diminta → Install → + Tambah Akun → Simpan & Login.
 
-## Windows (1.1.0)
+## Windows (1.1.1)
 - 50 slot akun Muse, sesi login terpisah per slot, sidebar akun bisa ditutup agar layar Muse lebih lebar
 - **Proxy per akun** HTTP/SOCKS5 + Uji Proxy
 - **Upload config VPN WireGuard `.conf`**: tiap akun bisa punya config VPN sendiri-sendiri dan aktif bersamaan, atau satu config dipasang ke akun terpilih / semua akun (berbagi satu koneksi, IP keluar sama). VPN hanya untuk akun yang dipilih, tidak mengubah koneksi seluruh PC, tidak perlu Administrator. Tes Koneksi menampilkan IP keluar, negara/kota, dan latensi. Config tersimpan terenkripsi (DPAPI) hanya di PC pengguna.
 - **Update dari dalam aplikasi**: cek versi Windows terbaru di GitHub saat dibuka + tombol **Cek Update** di Pengaturan; installer versi baru diunduh dari dalam aplikasi dan diverifikasi ukuran + SHA-256 sebelum dibuka.
+- **Perbaikan 1.1.1**: negara/kota IP keluar kini muncul di Tes Koneksi dan daftar config (rantai beberapa penyedia geo cadangan lewat tunnel yang sama).
 - 4 tema: Terang, Redup, Gelap, Biru Kalem. Tanpa Broadcast.
 
-Unduh installer Windows 1.1.0: https://github.com/neo56coid-pixel/NEO56---Musemu/releases/download/windows-v1.1.0/NEO56-Musedub-Windows-1.1.0-Setup.exe
+Unduh installer Windows 1.1.1: https://github.com/neo56coid-pixel/NEO56---Musemu/releases/download/windows-v1.1.1/NEO56-Musedub-Windows-1.1.1-Setup.exe
 Syarat: Windows 10/11 64-bit. Installer belum ditandatangani digital; bila SmartScreen muncul: More info > Run anyway. Config VPN disediakan pengguna dari penyedia VPN yang memberi file WireGuard `.conf`.
 
 ## Catatan
